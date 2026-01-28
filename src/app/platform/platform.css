@@ -1,0 +1,19 @@
+a {
+    margin-left: 50px;
+
+}
+
+a img {
+    height: 30px;
+    width: 30px;
+    object-fit: cover;
+    background-color: beige;
+    margin-left: 150px;
+    border-radius: 30px;
+
+
+}
+
+.service:hover {
+    background-color: red;
+}

@@ -1,0 +1,92 @@
+<app-nav></app-nav>
+<section class="bg-[#f4f6ff] py-20 px-10">
+    <h2 class="text-center text-4xl font-semibold text-[#07125e]">
+        Why Choose Hexaware Technologies
+    </h2>
+
+    <p class="text-center text-gray-600 mt-4 mb-14 text-lg">
+        AI-led solutions crafted with human intelligence
+    </p>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+
+        <!-- Card 1 -->
+        <div class="feature-card">
+            <div class="icon bg-blue-100 text-blue-700">🤖</div>
+            <h3>AI-Led Transformation</h3>
+            <p>
+                Intelligent automation and AI-powered solutions for smarter and faster
+                business outcomes.
+            </p>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="feature-card">
+            <div class="icon bg-purple-100 text-purple-700">☁️</div>
+            <h3>Cloud-First Strategy</h3>
+            <p>
+                Secure, scalable, and flexible cloud solutions to accelerate innovation.
+            </p>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="feature-card">
+            <div class="icon bg-green-100 text-green-700">💻</div>
+            <h3>Digital & Software</h3>
+            <p>
+                Customer-centric digital platforms with superior performance and UX.
+            </p>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="feature-card">
+            <div class="icon bg-yellow-100 text-yellow-700">📊</div>
+            <h3>Data & Analytics</h3>
+            <p>
+                Data-driven insights using AI to unlock new business opportunities.
+            </p>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="feature-card">
+            <div class="icon bg-red-100 text-red-700">⚙️</div>
+            <h3>Automation Platforms</h3>
+            <p>
+                Proprietary platforms like Tensai® and Amaze® to boost IT efficiency.
+            </p>
+        </div>
+
+        <!-- Card 6 -->
+        <div class="feature-card">
+            <div class="icon bg-indigo-100 text-indigo-700">🧠</div>
+            <h3>Human-Centric Design</h3>
+            <p>
+                Technology designed around people for meaningful digital experiences.
+            </p>
+        </div>
+
+    </div>
+</section>
+<div>
+    <!-- HERO -->
+
+    <!-- FEATURES -->
+
+
+    <!-- INDUSTRIES -->
+    <section class="industries">
+        <h2 class="section-title">Industries We Serve</h2>
+
+        <div class="industry-grid">
+            <div class="industry-card slide-up" *ngFor="let industry of industries">
+                <img [src]="industry.image" />
+                <div class="industry-content">
+                    <h3>{{ industry.name }}</h3>
+                    <p>{{ industry.desc }}</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+</div>
+<app-footer></app-footer>

@@ -1,0 +1,57 @@
+button {
+    background: transparent;
+    border: none;
+    text-align: left;
+    padding: 16px;
+    font-size: 15px;
+    cursor: pointer;
+    border-left: 3px solid transparent;
+    color: #555;
+    width: 300px;
+    border-top: 1px solid beige;
+    border-bottom: 1px solid beige;
+
+}
+
+
+button.active {
+    border-left: 3px solid #0057b8;
+    color: #0057b8;
+    font-weight: 600;
+}
+
+.card {
+    height: 300px;
+    width: 400px;
+    background-color: #CBD0E5;
+}
+
+.parent {
+    padding-top: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    width: 900px;
+    gap: 50px;
+}
+
+.card h1 {
+    padding: 20px;
+    padding-bottom: 20px;
+    font-weight: 300;
+    font-size: 30px;
+    color: #07125E;
+}
+
+.card p {
+    padding: 20px;
+    color: #07125E;
+}
+
+.card:hover {
+    background-color: #3c2cda;
+    cursor: pointer;
+    color: white;
+
+}

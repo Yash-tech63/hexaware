@@ -1,0 +1,86 @@
+<app-nav></app-nav>
+<div style="overflow:hidden; position: relative; height:600px;">
+    <img src="https://d28y8cu0ilslnd.cloudfront.net/wp-content/uploads/2025/12/470-by-342-px.jpg
+
+" style="height:100%; width:100%; object-fit:cover;" alt="">
+
+    <p style="position:absolute; top:40px; left:40px; color:white;">
+        AgentVerse
+
+
+
+    </p>
+
+    <div style="
+        position:absolute;
+        top:50%;
+        left:50%;
+        transform:translate(-50%, -50%);
+        text-align:center;
+        width:80%;
+    ">
+        <h1 style="color:white; font-size:70px; font-weight:300;">
+            Move From Pilots to Production with Hexaware AgentVerse: AI Agent Platform
+        </h1>
+        <p style="color: white; font-size: 20px;">
+            560+ enterprise AI agents. Orchestrated for outcomes.
+        </p>
+    </div>
+</div>
+<div style="padding:100px; text-align:start; color: #07125E;">
+    <p style="font-size:18px;">
+        Hexaware AgentVerse is an enterprise AI agent platform with 560+ ready-to-use agents. It connects to your CRM,
+        ITSM, knowledge bases, data platforms, and communication tools—then uses advanced orchestration to automate
+        conversations, understand process documents, and run back-office actions. It gives enterprises a governed and
+        consistent way to deploy agentic AI with guardrails, observability, and role-based access.
+
+        Most organizations stay stuck in PoCs. AgentVerse helps you break out, plug AI agents into your environment
+        faster, and scale from one use case to many. The result is real adoption, real automation, and real business
+        impact.
+    </p>
+    <div style="padding-top: 100px">
+        <h1 style="font-weight: 300;">How Hexaware AgentVerse Works</h1>
+    </div>
+    <div style="padding-top: 60px; width: 500px;">
+        <p>Hexaware AgentVerse combines intelligent agent orchestration with enterprise-grade AI governance to
+            seamlessly coordinate multiple enterprise AI agents across your technology ecosystem.</p>
+    </div>
+
+    <div style="display: flex;
+      align-items: flex-start; padding-top: 40px; width: 100%;
+       justify-content: space-between; ">
+        <div style="flex-direction: column;">
+            <button *ngFor="let item of data; let i = index" (click)="select(i)" [class.active]="i === active">
+                {{ item.title }}
+            </button>
+        </div>
+
+        <div>
+            <p style="width: 50%;">{{ data[active].description }}</p>
+        </div>
+
+    </div>
+    <section class="agentverse">
+        <h2>Key Capabilities</h2>
+
+        <div class="accordion">
+
+            <div class="item" *ngFor="let feature of features; let i = index">
+
+                <div class="header" (click)="toggle(i)">
+                    <span class="title">{{ feature.title }}</span>
+                    <span class="icon">
+                        {{ activeIndex === i ? '−' : '+' }}
+                    </span>
+                </div>
+
+                <div class="content" *ngIf="activeIndex === i">
+                    <p>{{ feature.description }}</p>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+</div>
+<app-footer></app-footer>

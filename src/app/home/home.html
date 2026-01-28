@@ -1,0 +1,145 @@
+<div style="height: 700px;">
+    <video style="position: absolute; border-radius: 20px; object-fit: cover; height: 700px; margin-left: 20px; "
+        src="https://d28y8cu0ilslnd.cloudfront.net/wp-content/uploads/2025/06/HeroBanner-New.mp4" autoplay loop
+        muted></video>
+    <div class="p-10 ">
+        <h1
+            style="position: relative; padding-top: 80px; line-height: 90px;  gap: 30px; padding-left: 80px; font-size: 70px; font-weight: 400; width:600px; color: white;">
+            Artificial Intelligence Led.
+
+        </h1>
+        <h1
+            style="position: relative; line-height: 80px;  gap: 30px; padding-left: 90px; padding-top: 20px; color: blue; font-weight: 400; font-size: 60px; width:700px;">
+            Human Intelligence Perfected.
+
+        </h1>
+
+    </div>
+</div>
+<div class=" w-full bg-blue-800 p-7 mt-2 ">
+    <h1 class="ml-10 text-3xl w-250 p-5">Empower Your Business with Access to World-Class Products, Services, and
+        Solutions</h1>
+
+    <div id="parent">
+        <div class="child">
+            <h1>Digital & Software</h1>
+            <p>Superior and differentiated customer experiences to enhace competitive advantage</p>
+            <img src="https://d28y8cu0ilslnd.cloudfront.net/wp-content/uploads/2024/02/Hexaware-Digital-and-Software.jpg"
+                alt="">
+        </div>
+        <div class="child">
+            <h1>Cloud</h1>
+            <p>flexible cloud solutions to accelerate your to the future</p>
+            <img src="https://d28y8cu0ilslnd.cloudfront.net/wp-content/uploads/2024/02/Hero_Transformative-Cloud-Solutions-That-Address-Tomorrows-Business-Challenges-2.jpg"
+                alt="">
+        </div>
+        <div class="child">
+            <h1>Digital IT Operations</h1>
+            <p>Enterprise-wide IT transformation to ensure business access</p>
+            <img src="https://d28y8cu0ilslnd.cloudfront.net/wp-content/uploads/2024/02/Hexaware-Digital-IT-Operations.jpg"
+                alt="">
+        </div>
+        <div class="child">
+            <h1>Data & Analytics</h1>
+            <p>
+                AI-enabled, data-driven decisions to open the door to new possibilities
+            </p>
+            <img src="https://d28y8cu0ilslnd.cloudfront.net/wp-content/uploads/2024/02/shutterstock_2223351451-1-300x169-1.jpg"
+                alt="">
+        </div>
+        <div class="child ">
+            <h1>Enterprise Platform Services </h1>
+            <p>ampilify your business outcomes and driven innovation with hexaware's Enterprise platform services</p>
+            <img style="margin-top: 12px;"
+                src="https://d28y8cu0ilslnd.cloudfront.net/wp-content/uploads/2024/02/Hexaware-Enterprise-platforms.jpg"
+                alt="">
+        </div>
+        <div class="child">
+            <h1>
+                Busineess process Services
+            </h1>
+            <p>supercharged business process transformation to deliver true value </p>
+            <img style="margin-top: 36px;"
+                src="https://d28y8cu0ilslnd.cloudfront.net/wp-content/uploads/2024/02/Hexaware-Business-process-services.jpg"
+                alt="">
+        </div>
+    </div>
+
+</div>
+<div class="custom">
+
+    <div style="padding: 50px; margin-top: 50px; text-align: center ; color: #07125E;">
+        <p style="font-size: 30px; font-family: sans-serif;">We empower you to rise above any challenge</p>
+        <h1
+            style="font-size: 50px; line-height: 80px; font-family: sans-serif; margin-left: 250px; padding-top: 20px; width: 700px; text-align: center;">
+            Cusromized for you and your digital journey
+        </h1>
+    </div>
+    <div class="slider-wrapper">
+        <!-- <div class="father">
+            <div class="beta active">
+                <button>transition to a product based approach</button>
+                <img src="https://d28y8cu0ilslnd.cloudfront.net/wp-content/uploads/2024/01/1_Journey_Transitioning.jpg"
+                    alt="">
+                <p>move from a project-based to product-based approach and elevate digital experiences that are integral
+                    sucess drivers.</p>
+            </div>
+            <div class="beta">
+                <button>Achieve seamless cloud migration</button>
+                <img src="https://d28y8cu0ilslnd.cloudfront.net/wp-content/uploads/2024/01/2_Journey_Achieving.jpg"
+                    alt="">
+                <p>Eliminate business disruption during migration and experience a smooth transition with our
+                    proprietary
+                    Amaze® technology.
+                </p>
+            </div>
+            <div class="beta">
+                <button>Unlock potential with data & AI</button>
+                <img src="https://d28y8cu0ilslnd.cloudfront.net/wp-content/uploads/2024/01/3_Journey_Unlocking.jpg"
+                    alt="">
+                <p>Rely on our team of experts to establish a solid data foundation and harness the power of AI for
+                    digital
+                    transformation success.
+                </p>
+            </div>
+            <div class="beta">
+                <button>Improve infrastructure management</button>
+                <img src="https://d28y8cu0ilslnd.cloudfront.net/wp-content/uploads/2024/01/4_Journey_Improving.jpg"
+                    alt="">
+                <p>Do away with outdated infrastructure and utilize our comprehensive automation platform Tensai® for
+                    enhanced customer experiences and operational efficiency.</p>
+            </div>
+            <div class="beta">
+                <button>Optimize business processes</button>
+                <img src="https://d28y8cu0ilslnd.cloudfront.net/wp-content/uploads/2024/01/5_Journey_Optimizing.jpg"
+                    alt="">
+                <p>Gain fresh insights into your processes to identify and resolve points of friction, leading to
+                    improved
+                    productivity and a better user experience..</p>
+            </div>
+        </div> -->
+    </div>
+
+    <div class="journey">
+
+        <div class="left m-3 ">
+            <button *ngFor="let item of data; let i = index" (click)="select(i)" [class.active]="i === activeIndex">
+                {{ item.title }}
+            </button>
+        </div>
+
+
+        <div class="right">
+            <div class="image-layer" *ngFor="let item of data; let i = index" [ngStyle]="getStyle(i)">
+                <img [src]="data[activeIndex].image" />
+            </div>
+        </div>
+
+        <p class="ml-30">{{ data[activeIndex].description }}</p>
+
+    </div>
+
+</div>
+<div>
+    <app-footer></app-footer>
+</div>

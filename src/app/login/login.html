@@ -1,0 +1,26 @@
+<div class="login-container">
+    <img class="bg"
+        src="https://d28y8cu0ilslnd.cloudfront.net/wp-content/uploads/2025/07/Cloud-Playbook_VMware-to-AWS-Migration-and-Architecting-Your-Cloud-Future_Landing-page.jpg"
+        alt="" />
+
+    <div class="overlay"></div>
+
+    <div class="login-card">
+        <h1>Hexaware</h1>
+        <p>AI-Led. Human Intelligence Perfected.</p>
+
+        <form>
+            <input type="text" placeholder="Username" [(ngModel)]="username" name="username" />
+
+            <input type="password" placeholder="Password" [(ngModel)]="password" name="password" />
+
+            <button type="button" (click)="getuser()">Login</button>
+
+            <span class="error" *ngIf="errorMsg">
+                {{ errorMsg }}
+            </span>
+        </form>
+    </div>
+</div>
+
+<router-outlet></router-outlet>

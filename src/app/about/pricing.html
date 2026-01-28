@@ -1,0 +1,56 @@
+<app-nav></app-nav>
+<div>
+    <section class="pricing-section">
+        <h2>Pricing Models</h2>
+
+        <div class="pricing-cards">
+            <div class="card" *ngFor="let p of pricingModels">
+                <h3>{{ p.plan }}</h3>
+                <p>{{ p.description }}</p>
+
+                <ul>
+                    <li *ngFor="let f of p.features">{{ f }}</li>
+                </ul>
+
+                <div class="price-details">
+                    <p *ngIf="p.pricing.starting">Starting at: {{ p.pricing.starting }}</p>
+                    <p *ngIf="p.pricing.enterprise">Enterprise: {{ p.pricing.enterprise }}</p>
+                    <p *ngIf="p.pricing.model">Model: {{ p.pricing.model }}</p>
+                    <p *ngIf="p.pricing.note">{{ p.pricing.note }}</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="partners">
+        <h2>Our Core Partners</h2>
+
+        <div class="partners-grid">
+            <div class="partner-card" *ngFor="let partner of partners">
+                <img [src]="partner.image" [alt]="partner.name" />
+                <h3>{{ partner.name }}</h3>
+            </div>
+        </div>
+    </section>
+    <section class="esg">
+
+        <div class="esg-card" *ngFor="let item of esgData">
+            <img [src]="item.image" [alt]="item.type">
+
+            <div class="content">
+                <h3>{{ item.type }}</h3>
+                <p>{{ item.description }}</p>
+
+                <ul>
+                    <li *ngFor="let point of item.points">
+                        {{ point }}
+                    </li>
+                </ul>
+
+                <button class="arrow-btn">→</button>
+            </div>
+        </div>
+
+    </section>
+</div>
+<app-footer></app-footer>

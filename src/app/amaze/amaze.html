@@ -1,0 +1,75 @@
+<app-nav></app-nav>
+<div style="overflow:hidden; position: relative; height:600px;">
+    <img src="https://d28y8cu0ilslnd.cloudfront.net/wp-content/uploads/2024/04/Amaze_Section-Image-1-300x218-1.png
+" style="height:100%; width:100%; object-fit:cover;" alt="">
+
+    <p style="position:absolute; top:40px; left:40px; color:white;">
+        Amaze
+
+
+    </p>
+
+    <div style="
+        position:absolute;
+        top:50%;
+        left:50%;
+        transform:translate(-50%, -50%);
+        text-align:center;
+        width:80%;
+    ">
+        <h1 style="color:white; font-size:70px; font-weight:300;">
+            Reach For the Cloud with Amaze®
+        </h1>
+        <p style="color: white; font-size: 20px;">
+            Why settle for the ordinary? Unlock value with rapid, cost-efficient cloud and data migration or
+            modernization
+        </p>
+    </div>
+</div>
+<div style="padding:100px; text-align:start; color: #07125E;">
+    <p style="font-size:18px;">
+        Hexaware’s Amaze® platform transforms your move to the cloud—fueled by automation, it positions your business at
+        the forefront of cloud transformation.
+    </p>
+    <div style="padding-top: 100px">
+        <h1 style="font-weight: 300;">Amaze® Overview</h1>
+    </div>
+
+    <div style="display: flex;
+    align-items: flex-start; padding-top: 40px; width: 100%;
+    justify-content: space-between; ">
+        <div style="flex-direction: column;">
+            <button *ngFor="let item of data; let i = index" (click)="select(i)" [class.active]="i === activeIndex">
+                {{ item.title }}
+            </button>
+        </div>
+
+        <div>
+            <p style="width: 50%;">{{ data[activeIndex].description }}</p>
+        </div>
+
+
+    </div>
+    <div style="padding-top: 80px;">
+        <h1 style="font-weight: 300">Experience the Amaze® Difference</h1>
+    </div>
+    <div class="parent">
+        <div class="card">
+            <h1>Amaze® for Cloud</h1>
+            <p>Effortlessly modernize your enterprise with an AI-automated cloud journey, transforming your
+                applications, databases, and platforms into value powerhouses.</p>
+        </div>
+        <div class="card">
+            <h1>Amaze® for Data and A</h1>
+            <p>
+                Accelerate your enterprise AI journey with intelligent data modernization. Transform fragmented data
+                into unified, efficient pipelines for a trusted data foundation</p>
+        </div>
+        <div class="card">
+            <h1>Amaze® for ERP</h1>
+            <p>Power through with an all-in-one ERP AI Cloud transformation platform, designed to simplify your adoption
+                of new business models, mergers, and divestitures.</p>
+        </div>
+    </div>
+</div>
+<app-footer></app-footer>
